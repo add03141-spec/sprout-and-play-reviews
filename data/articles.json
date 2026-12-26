@@ -152,5 +152,38 @@
     "readTime": "6 min read",
     "icon": "diaperbag",
     "featured": false
+  },
+  {
+    "id": "baby-teething-toys-sore-gums",
+    "title": "Best Baby Teething Toys for Sore Gums and Fussy Days",
+    "category": "Baby & Toddler Gear",
+    "summary": "Compare four baby teething toys for sore gums and fussy days, covering grip, materials, cleaning, chilling options, and supervision-friendly everyday use.",
+    "url": "posts/best-baby-teething-toys-sore-gums.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "default",
+    "featured": false
+  },
+  {
+    "id": "toy-storage-organizers-small-playrooms",
+    "title": "Best Toy Storage Organizers for Small Playrooms and Living Rooms",
+    "category": "Educational & Wooden Toys",
+    "summary": "Compare four toy storage organizers for small playrooms and living rooms, covering bin sizes, footprint, toddler access, sturdiness, and cleanup routines that stick.",
+    "url": "posts/best-toy-storage-organizers-small-playrooms.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "blocks",
+    "featured": false
+  },
+  {
+    "id": "wooden-busy-boards-toddlers-focus",
+    "title": "Best Wooden Busy Boards for Toddlers Who Need Focused Independent Play",
+    "category": "Educational & Wooden Toys",
+    "summary": "Compare four wooden busy boards for toddlers who need focused independent play, covering activities, sturdiness, travel use, age fit, and supervision-friendly design.",
+    "url": "posts/best-wooden-busy-boards-toddlers-focus.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "artkit",
+    "featured": false
   }
 ]
